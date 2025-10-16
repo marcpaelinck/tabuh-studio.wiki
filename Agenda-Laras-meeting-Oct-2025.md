@@ -5,7 +5,7 @@
 # Vision
 What is the common goal that we want to achieve?
 
-#Way of working
+# Way of working
 - Common repository
 - (Agile) WoW
 - Communication methods (email, WhatsApp, …)
