@@ -6,7 +6,7 @@
 # Vision / Purpose
 - Common goal
 - Target users
-- Target platforms (PC, phone, tablet, iOS/Android app)
+- Target platforms (browser (PC, phone, tablet), iOS/Android app)
 
 # Way of working
 - Common repository
