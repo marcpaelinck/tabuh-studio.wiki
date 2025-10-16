@@ -1,6 +1,7 @@
 # Basic working agreements
 - availability and roles
-- Respective expectations of our cooperation.
+- Mutual expectations of our cooperation.
+- ...
 
 # Vision / Purpose
 - Common goal
