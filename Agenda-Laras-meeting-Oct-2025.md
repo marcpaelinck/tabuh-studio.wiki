@@ -2,34 +2,38 @@
 - availability and roles
 - Respective expectations of our cooperation.
 
-# Vision
-What is the common goal that we want to achieve?
+# Vision / Purpose
+- Common goal
+- Target users
 
 # Way of working
 - Common repository
 - (Agile) WoW
-- Communication methods (email, WhatsApp, …)
+- Collaboration tools
 - Frequency of (web)meetings
 - Code reviews
 - ...
 
-# General coding conventions
-- Language (TextScript)
+# Architecture
+
+## Technical considerations
+- Frontend / Backend frameworks
+- Database
+- Hosting
+- ...
+## General coding conventions
 - Code structure
 - Libraries, React components
 - Linter rules
 - Conventions on how to use React and Tailwind
 - ...
 
-# Specific coding aspects
+## Specific coding aspects
 - General functionality
 - Internal object structure
 - Parsing issues
+- Optimizing React / responsiveness
 - ...
 
-# Technical solutions
-- Deployment environment
-- Database
-- ...
 
 # Possible future developments
