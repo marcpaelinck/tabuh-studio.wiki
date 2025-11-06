@@ -1,3 +1,3 @@
 Home
-> Notation files
-> JSON representation
+* Notation files
+* JSON representation
