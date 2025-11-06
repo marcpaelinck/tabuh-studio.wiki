@@ -1,3 +1,7 @@
+# JSON representation of the notation files
+
+Note: the current version of the application uses this representation as input. In the final situation the application should be able to convert notation files into this JSON format.
+
 | Key        | Level | Definition |
 |------------|-------|------------|
 | _System_   |   1   | Typically corresponds with a gongan. |
@@ -6,3 +10,17 @@
 | _Measure_  |   4   | Notation of a single instrument within a section. Can contain multiple passes. |
 | _Notes_    |   5   | List of notes. This is the source for the audio rendering and the instrument animation. Extensions (=prolongation of a note) and silences are not represented here. |
 | _Notation_ |   5   | List of notation symbols, including extensions and silences. This is the source for the cursor animation (synchronized scrolling through the notation)  |
+
+## json alternatives
+
+Using one of these alternatives should reduce the loading time and CPU usage.
+
+| Description       | Human-Readable? | Key Strengths                                                                 | Key Trade-offs                                                                                   | Best For                                                                                      |
+|-------------------|------------------|--------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
+| JSON              | Yes              | Universal adoption, easy to read and debug, no schema needed.                 | Larger size, slower parsing than binary formats.                                                 | Public APIs, configuration files, quick prototyping.                                          |
+| UBJSON            | Partially (via hex editor) | 100% JSON compatibility, more compact than JSON, faster parsing, rich numeric type support. | Less human-readable than pure text JSON; community-driven spec rather than formal standard like CBOR. | High-performance REST APIs seeking a drop-in binary optimization for JSON, data storage.      |
+| MessagePack       | No               | Very fast, simple setup, good for network transmission, no schema needed.     | Not human-readable; less widely adopted than JSON.                                               | Network communication, resource-constrained environments (mobile/embedded).                  |
+| CBOR              | No               | Highly compact, efficient parsing, designed for constrained devices, IETF standard. | Not human-readable; less mainstream tooling than Protobuf/MessagePack.                           | IoT applications, constrained networks, firmware manifests.                                   |
+| Protocol Buffers  | No               | Extremely fast serialization/deserialization, highly compact data size, strong type safety, supports schema evolution. | Requires schema definition and code generation step; not human-readable.                         | High-performance RPC (gRPC), microservices communication, data storage where performance is critical. |
+| Apache Avro       | No               | Strong support for schema evolution (backwards/forwards compatibility), good read/write performance. | Requires the schema to be available at both read and write time; not human-readable.             | Streaming data pipelines, long-term data storage, big data environments.                      |
+| BSON              | No               | Extends JSON data types (e.g., date, binary data), efficient storage and traversal within the MongoDB ecosystem. | Tightly tied to MongoDB; can be less compact than other binary formats.                          | MongoDB applications, document databases.                                                     |
