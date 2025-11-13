@@ -2,7 +2,7 @@
 
 Tabuh Studio is currently being developed. A live test version can be found [here](https://swarasanti.nl/tabuh-studio-test/). The main objective is to enable gamelan players to practice at home, with or without an instrument. In addition, it should be possible for experienced players to contribute to the content by providing the notation for additional compositions. This is why one of the intended additions consists of a user-friendly online notation editor.
 
-Tabuh Studio builds upon the current [midi player](https://swarasanti.nl/online-studie/) application, which is actively being used by players in The Netherlands, Belgium and Spain.
+Tabuh Studio builds upon the experience gained from the development of the current [midi player](https://swarasanti.nl/online-studie/) application. This app is actively being used by players in The Netherlands, Belgium and Spain.
 
 <img width="80%" height="80%" alt="image" src="https://github.com/user-attachments/assets/2b70bb97-2066-4e48-9a76-82d8439d965c" />
 
