@@ -77,4 +77,4 @@ Terminology:
   - one octave: value = 1
   - two octaves: the lower octave is numbered 0, the second one 1.
   - three octaves: the octaves are numbered 0 through 3. Usually octaves 0 and 2 will contain fewer notes than octave 1.
-  - **metadata** - instructions to the MIDI generator, such as tempo changes, loops and repeats.
+ - **metadata** - instructions to the MIDI generator, such as tempo changes, loops and repeats.
