@@ -25,6 +25,29 @@ Note: the current version of the application uses this representation as input. 
 | tempo | [number, number] | tempo at the start and at the end of the section |
 | staves | {[position: string]: Stave} | information about notes and notation for each instrument position |
 
+|Stave||notation information for a single position |
+|------|----|----|
+| velocity | [number, number] | velocity (dynamics) at the start and at the end of the section (0.0 - 1.0) |
+| notes|  Note[] | source for audio rendering and instrument animation |
+| notation | Symbol[] | source for cursor animation |
+
+|Note|| information about a note and its duration |
+|------|----|----|
+| s | string | symbol corresponds with a specific note - instrument - stroke combination |
+| t | number | attack (start) time of the note. |
+| d | number | duration of the note. |
+This notation enables notes to 'overlap', meaning that a note can be sustained until after the next note is played on the same instrument.
+
+
+|Symbol || a note or rest as it appears in the original notation.|
+|------|----|----|
+| s | string | symbol. |
+| t | number | attack (start) time of the note or rest. |
+| d | number | duration of the note or rest. |
+The difference between Note and Symbol is that Symbol elements also contain rests (both note extensions '-' and silences '.'). The duration of a symbol therefore typically equals that of a base note. However there are a few exceptions.
+
+
+
 
 | Key        | Level | Definition |
 |------------|-------|------------|
