@@ -1,6 +1,30 @@
 # JSON representation of the notation files
 
-Note: the current version of the application uses this representation as input. In the final situation the application should be able to convert notation files into this JSON format.
+Note: the current version of the application uses this representation as input. In the final situation the application should be able to convert notation files into this JSON format. Time values are expressed in _BaseNote_ units, i.e. in sixteenth notes.
+
+|Root|| Represents a _score_, i.e. a notation document  |
+|------|----|----|
+| title | string ||
+| composer | string ||
+| systems | System[] ||
+
+|System||Typically corresponds with a _gongan_.|
+|------|----|----|
+| id |   number   | unique id |
+| gongan |   number   | id of the gongan. Is not necessarily unique. |
+| starttime |   number   | start time of the first section.  |
+| duration |   number   | total duration of all sections in the system |
+| part | string \| null | start of a new part, e.g. _pengawak_, _pengecet_. |
+| sections | Section[] | |
+
+|Section||Typically corresponds with a _kempli beat_.|
+|------|----|----|
+| id |   number   | unique id within the parent system |
+| starttime |   number   | Earliest attack time of the note(s) in the section. |
+| duration |   number   | total duration of the section |
+| tempo | [number, number] | tempo at the start and at the end of the section |
+| staves | {[position: string]: Stave} | information about notes and notation for each instrument position |
+
 
 | Key        | Level | Definition |
 |------------|-------|------------|
