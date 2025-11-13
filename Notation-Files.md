@@ -9,7 +9,7 @@ The notation files are TSV formatted and can best be viewed using an editor that
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/11365beb-7d27-45cc-b0e1-345c9c22458e" />
 
 Each notation file starts with information in the first line including title, instrument types, and the font used. This is followed by multiple _systems_ (called _gongan_ in the Python application) separated by an empty line. </br>
-A gongan contains notation for each instrument on a separate line, and can be preceded and/or followed by metadata. The metadata contains instructions for the execution (performance) of the notation.
+A gongan contains notation for each instrument on a separate line, and can be preceded and/or followed by metadata. The notation lines are preceded by (an abbreviation of) the name of the instrument position or positions. The metadata contains instructions for the execution (performance) of the notation.
 
 ## Gongan metadata
 | keyword | parameters | values | example |default |comment |
