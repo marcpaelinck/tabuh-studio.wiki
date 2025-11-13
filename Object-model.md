@@ -31,32 +31,21 @@ Note: the current version of the application uses this representation as input. 
 | notes|  Note[] | source for audio rendering and instrument animation |
 | notation | Symbol[] | source for cursor animation |
 
-|Note|| information about a note and its duration |
+|Note*|| information about a note and its duration |
 |------|----|----|
 | s | string | symbol corresponds with a specific note - instrument - stroke combination |
 | t | number | attack (start) time of the note. |
 | d | number | duration of the note. |
-This notation enables notes to 'overlap', meaning that a note can be sustained until after the next note is played on the same instrument.
 
+\* Note elements can overlap in time, meaning that a note can be sustained until after the next note is played on the same instrument.
 
-|Symbol || a note or rest as it appears in the original notation.|
+|Symbol* || a note or rest as it appears in the original notation.|
 |------|----|----|
 | s | string | symbol. |
 | t | number | attack (start) time of the note or rest. |
 | d | number | duration of the note or rest. |
-The difference between Note and Symbol is that Symbol elements also contain rests (both note extensions '-' and silences '.'). The duration of a symbol therefore typically equals that of a base note. However there are a few exceptions.
 
-
-
-
-| Key        | Level | Definition |
-|------------|-------|------------|
-| _System_   |   1   | Typically corresponds with a gongan. |
-| _Part_     |   2   | Named part of a composition such as _pepeson_, _pengawak_, _pengecet_, _batel_. This level has two functionalities: <ol><li>Being able to add tags to the progress bar.</li><li>Being able to playback parts in a loop.</li></ol> **Not implemented yet**. |
-| _Section_  |   3   | Mostly spans one kempli beat |
-| _Measure_  |   4   | Notation of a single instrument within a section. Can contain multiple passes. |
-| _Notes_    |   5   | List of notes. This is the source for the audio rendering and the instrument animation. Extensions (=prolongation of a note) and silences are not represented here. |
-| _Notation_ |   5   | List of notation symbols, including extensions and silences. This is the source for the cursor animation (synchronized scrolling through the notation)  |
+\* The difference between Note and Symbol is that Symbol elements also contain rests (both note extensions '-' and silences '.'). The duration of a symbol therefore typically equals that of a base note. However there are a few exceptions.
 
 ## json alternatives
 
