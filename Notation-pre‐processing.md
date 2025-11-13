@@ -5,8 +5,7 @@ The pre-processing of the .tsv notation files is performed by a Python applicati
 | SettingsValidationAgent | Validates the configuration and user settings files. |
 | NotationParserAgent  | Parses the notation into a dict structure that reflects the notation. It uses the Tatsu library in combination with ebnf grammar files. The parser has no 'knowledge' about the instruments and idiom of the music. It only checks the basic structure of the notation as described in the grammar files and reports any syntax error. |
 | ScoreCreatorAgent  | Converts the results of the notation parser into a Score object: structure that is used internally. The agent uses 'knowledge' about the instruments and idiom of the music to interpret the notation. It also processes the metadata. |
-| RulesAgent  | Applies transformations to individual notes according to a set of rules. In case the same notation line is used for multiple instruments, this agent duplicates the line for each instrument and converts the 'generic' notes to instrument specific notes by applying instrument rules. The agent also updates the octave of grace notes.
- also updateS grace note octaves |
+| RulesAgent  | Applies transformations to individual notes according to a set of rules. In case the same notation line is used for multiple instruments, this agent duplicates the line for each instrument and converts the 'generic' notes to instrument specific notes by applying instrument rules. The agent also updates the octave of grace notes.|
 | NotePatternGeneratorAgent  | Creates sequences of Note objects to emulate patterns such as _tremolo_, _rake_ or_ norot_.  |
 | ScorePostprocessAgent  | Fills empty and shorthand beats and applies metadata. |
 | ScoreValidationAgent  | Validates the score and performs corrections if required. |
