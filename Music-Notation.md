@@ -1,1 +1,0 @@
-See <a href="https://swarasanti.nl/music-notation/" target="_blank">this page</a> on the Swara Santi website.
