@@ -4,7 +4,7 @@
 
 Tabuh Studio is a web app that enables gamelan players to practice at home, with or without an instrument. The app consists of an audio player with optional animation. The app is currently in development, a working test version is available at https://swarasanti.nl/tabuh-studio-test/
 
-Current functionalities include:
+## Current functionalities
 * Play back of one of 15+ compositions.
 * Selection of playback speed.
 * Focusing on a specific instrument:
@@ -13,7 +13,7 @@ Current functionalities include:
 ** A cursor scrolls through the notation for the instrument.
 ** Both the instrument and cursor animations are synchronized with the audio.
 
-Future functionalities for the player might include:
+## Possible future player functionalities
 * Simultaneous animation of multiple instruments.
 * Looping (repeated playback) of specific parts of a composition.
 ** Optionally gradually increasing the speed at each new loop.
@@ -22,4 +22,5 @@ Future functionalities for the player might include:
 * Enabling users to play along with a physical (or digital) instrument.
 ** This would require adapting the tuning of the audio to match physical music instruments.
 
+## Music Editor
 Next to a player, Tabuh Studio should enable users to contribute to the content: the list of available compositions (Balinese: tabuh). This will be realized through an online music editor. The development of this editor will start soon.
