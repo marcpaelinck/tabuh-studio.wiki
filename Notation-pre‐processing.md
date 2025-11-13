@@ -67,14 +67,3 @@ A gongan contains notation for each instrument on a separate line, and can be pr
 
 
 Metadata or comment lines can either appear at the top or at the bottom of a gongan. The position will not affect the functionality of a metadata tag. Gongan should be separated by one or more empty line(s).
-
-Terminology:
-- **tag** - the text at the beginning of a line (*comment*, *metadata* or the name of an instrument or instrument position).
-- **beat** - group of notes corresponding with one kempli beat. Each beat should be separated by a tab character. The kempli beats will be added by default and do not need to be written in the notation. For technical reasons, the kempli beat is added at the beginning of a beat. As a consequence the GIR should occur at the beginning of the first beat.
-- **flow** - the sequence in which the beats should be played. By default, the flow runs through the gongans in sequence. The flow can be modified with the use of LABEL and GOTO metadata items. These items can be used to repeat parts of the score or to skip to a next part.
-- **pass** - value that is incremented each time a beat is played. The first pass is numbered 1. Be aware that if a gongan is repeated but the first beat is skipped the first time, the pass value of this beat will be one lower than that of the other beats in the gongan.
-- **octave** - An octave runs from DING through DANG (or DAING for a seven-note tuning). Octaves are numbered from 0 through 2 and are relative to the instrument's range. The numbering depends on the number of octaves that are (partly) covered by the instrument.
-  - one octave: value = 1
-  - two octaves: the lower octave is numbered 0, the second one 1.
-  - three octaves: the octaves are numbered 0 through 3. Usually octaves 0 and 2 will contain fewer notes than octave 1.
- - **metadata** - instructions to the MIDI generator, such as tempo changes, loops and repeats.
