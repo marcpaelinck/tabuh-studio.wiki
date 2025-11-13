@@ -1,5 +1,12 @@
 | **Term**   | **Definition**    |
 |------------|-------------------|
+|Instrument  | An instrument type, such as PEMADE or JEGOGAN |
+|Instrument Group | Orchestra type, e.g. GONG_KEBYAR, SEMAR_PAGULINGAN. |
+|Position | Corresponds with a specific part played on an instrument, e.g. PEMADE_SANGSIH, REYONG_1 (leftmost position) |
+| Pitch | The name of the note or sound, e.g. DONG, PAK |
+| Octave | An octave runs from DING through DANG (or DAING for a seven-note tuning). Octaves are numbered from 0 through 2 and are relative to the instrument's range. The numbering depends on the number of octaves that are (partly) covered by the instrument. <ul><li>one octave: value = 1</li><li>two octaves: the lower octave is numbered 0, the second one 1.</li><li>three octaves: the octaves are numbered 0 through 3. Usually octaves 0 and 2 will contain fewer notes than octave 1.</li><ul/>||
+| Muting | The type of stroke. |
+| Stroke | Currently only used for the reyong, to denote whether the knob or the rim of a chime should be struck. |
 | System   | Typically corresponds with a gongan. |
 | Part     | Named part of a composition such as _pepeson_, _pengawak_, _pengecet_, _batel_. This level has two functionalities: <ol><li>Being able to add tags to the progress bar.</li><li>Being able to playback parts in a loop.</li></ol> **Not implemented yet**. |
 | Section  | Mostly spans one kempli beat |
@@ -11,5 +18,4 @@
 | Beat | group of notes corresponding with one kempli beat. Each beat should be separated by a tab character. The kempli beats will be added by default and do not need to be written in the notation. For technical reasons, the kempli beat is added at the beginning of a beat. As a consequence the GIR should occur at the beginning of the first beat.|
 | Flow | the sequence in which the beats should be played. By default, the flow runs through the gongans in sequence. The flow can be modified with the use of LABEL and GOTO metadata items. These items can be used to repeat parts of the score or to skip to a next part.|
 | Pass | value that is incremented each time a beat is played. The first pass is numbered 1. Be aware that if a gongan is repeated but the first beat is skipped the first time, the pass value of this beat will be one lower than that of the other beats in the gongan.|
-| Octave | An octave runs from DING through DANG (or DAING for a seven-note tuning). Octaves are numbered from 0 through 2 and are relative to the instrument's range. The numbering depends on the number of octaves that are (partly) covered by the instrument. <ul><li>one octave: value = 1</li><li>two octaves: the lower octave is numbered 0, the second one 1.</li><li>three octaves: the octaves are numbered 0 through 3. Usually octaves 0 and 2 will contain fewer notes than octave 1.</li><ul/>||
 |Metadata| instructions to the notation parser, such as tempo changes, loops and repeats.|
