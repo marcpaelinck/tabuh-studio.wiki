@@ -21,7 +21,7 @@ A full description of the alphabet can be found [here](https://github.com/marcpa
 ## Gongan metadata
 <table>
 <tr><td><b>AUTOKEMPYUNG</b></td><td colspan="5"><b>Suppresses automatic translation to kempyung for sangsih gangsa in case of common notation (e.g. same notation for all gangsa positions).</b></td></tr>
-<tr><td></td><td><b>parameters</b></td><td><b>values</b></td><td><b>example</b></td><td><b>default</b></td><td><b>comment</b></td><tr>
+<tr><td></td><td><b>parameters</b></td><td><b>values</b></td><td><b>example</b></td><td><b>default</b></td><td><b>comment</b></td></tr>
 <tr><td></td><td>status</td><td>*on* or *off*</td><td>*off*</td><td></td><td>Should always be *off*. *on* will have no effect.</td></tr>
 <tr><td></td><td>scope</td><td>*GONGAN* or *SCORE*</td><td>GONGAN</td><td>GONGAN</td><td>The scope for which to suppress the validation.</td></tr>
 <tr><td colspan="6"/></tr>
