@@ -11,6 +11,15 @@ The notation files are TSV formatted and can best be viewed using an editor that
 Each notation file starts with information in the first line including title, instrument types, and the font used. This is followed by multiple _systems_ (called _gongan_ in the Python application) separated by an empty line. </br>
 A gongan contains notation for each instrument on a separate line, and can be preceded and/or followed by metadata. The notation lines are preceded by (an abbreviation of) the name of the instrument position or positions. The metadata contains instructions for the execution (performance) of the notation.
 
+## Bali Music 5 font
+The notation uses a font that was created for this purpose. In order to generate the diacritics such as an overdot, underdot and slash (see line 35 in the above image), the font has the ability to superimpose several characters. For instance, an `e` with a slash appended to it (such as at the end of line 35 in the image) is written as `e/`. An `e` with a superimposed slash is written as `e?` (e + shift-slash).
+
+
+A full description of the alphabet can be found [here](https://github.com/marcpaelinck/gamelan-notation/blob/develop/config/font/balimusic5font.tsv). The following keyboard definition shows the location of the characters. Combining characters are displayed in blue (superimposed) or red (prefixed superscript).
+
+
+<img width="60%" alt="unnamed" src="https://github.com/user-attachments/assets/7229e44b-3f31-4a38-a41a-e024cbc0f2f2" />
+
 ## Gongan metadata
 | keyword | parameters | values | example |default |comment |
 |---------|------------|--------|---------|--------|-------|
