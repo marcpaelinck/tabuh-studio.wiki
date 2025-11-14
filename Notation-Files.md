@@ -103,5 +103,3 @@ A full description of the alphabet can be found [here](https://github.com/marcpa
 <tr><td></td><td>seconds</td><td>value with decimals</td><td>2.25</td><td></td><td>Number of seconds. Will be rounded off to the nearest quarter of a second.</td></tr>
 <tr><td></td><td>after</td><td>*true* or *false*</td><td>false</td><td>true</td><td>Indicates whether the silence should be added before or after the gongan (not operational yet).</td></tr>
 <table/>
-
-Metadata or comment lines can either appear at the top or at the bottom of a gongan. The position will not affect the functionality of a metadata tag. Gongan should be separated by one or more empty line(s).
