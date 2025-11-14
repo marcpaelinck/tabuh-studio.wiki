@@ -10,7 +10,7 @@ In the table below, the term `key` is used as a shorthand to refer to the part o
 | Muting | Determines the muting type when striking a key OPEN: no muting. ABBREVIATED: the key is muted immediately after striking. MUTED: the key is muted while striking. |
 | Stroke | Currently only used for the reyong, to denote whether the knob or the rim of a chime should be struck. |
 | System   | Typically corresponds with a gongan. |
-| Part     | Named part of a composition such as _pepeson_, _pengawak_, _pengecet_, _batel_. This level has two functionalities: <ol><li>Being able to add tags to the progress bar.</li><li>Being able to playback parts in a loop.</li></ol>. |
+| Part     | Named part of a composition such as _pepeson_, _pengawak_, _pengecet_, _batel_. This level has two functionalities: <ol><li>Being able to add tags to the progress bar.</li><li>Being able to playback parts in a loop.</li></ol> |
 | Section  | Mostly spans one kempli beat |
 | Measure  | Notation of a single instrument within a section. Can contain multiple passes. |
 | Position | This term is used to discern the different parts that can be played on the same (type of) instrument. Possible positions are _pemade polos_ , _kantilan polos_, _pemade sangsih_, _kantilan sangsih_ and _reyong1_ through _reyong4_. If there is only one position for an instrument type, then the instrument and its position have the same name. E.g. _ugal_, _jegogan_. <br/>A notation can use aggregated positions, e.g. _gangsa polos_ for  _pemade polos_ + _kantilan polos_, _pemade_ for _pemade polos_ + _pemade sangsih_ and gangsa for all pemade and kantilan positions. |
