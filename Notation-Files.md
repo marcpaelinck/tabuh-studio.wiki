@@ -21,11 +21,11 @@ A full description of the alphabet can be found [here](https://github.com/marcpa
 <img width="80%" alt="unnamed" src="https://github.com/user-attachments/assets/7229e44b-3f31-4a38-a41a-e024cbc0f2f2" />
 
 ## Gongan metadata
-The syntax of the metadata is:
+The syntax for metadata is:
 
-    {<TYPE> <param1>=<value1> <param2>=<value2> ...}
+    {<METADATA TYPE> <param1>=<value1> <param2>=<value2> ...}
 
-For the parameters with an asterisk (`*`), the name and equals sign of the first parameter can be omitted. In that case, the parameter value should occur immediately after the parameter type, e.g.:
+If a parameter is followed by an asterisk (`*`) in the table below, its name and the equals sign can be omitted. In that case the value should occur immediately after the metadata type, e.g.:
 
     {DYNAMICS f positions=[gangsa,ugal] pass=2}
 
