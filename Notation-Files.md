@@ -37,7 +37,7 @@ For the parameters with an asterisk (`*`), the name and equals sign of the first
 <tr><td colspan="6"/></tr>
 <tr><td><b>COPY</b></td><td colspan="5"><b>Creates a copy of the given (labeled) gongan</b></td></tr>
 <tr><td></td><td><b>parameters</b></td><td><b>values</b></td><td><b>example</b></td><td><b>default</b></td><td><b>comment</b></td></tr>
-<tr><td></td><td>template</td><td>label name</td><td>PENGECET_REGULAR</td><td></td><td>the gongan that should be copied</td></tr>
+<tr><td></td><td>template*</td><td>label name</td><td>PENGECET_REGULAR</td><td></td><td>the gongan that should be copied</td></tr>
 <tr><td></td><td>include</td><td>list of metadata types</td><td>[DYNAMICS, TEMPO]</td><td>[]</td><td>By default the gongan content is copied without metadata.</td></tr>
 <tr><td colspan="6"/></tr>
 <tr><td><b>DYNAMICS</b></td><td colspan="5"><b>Sets dynamics or a gradual increase/decrease in dynamic.</b></td></tr>
