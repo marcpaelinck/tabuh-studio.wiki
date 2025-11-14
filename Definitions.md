@@ -3,7 +3,7 @@
 |Instrument  | An instrument type, such as PEMADE or JEGOGAN |
 |Instrument Group | Orchestra type, e.g. GONG_KEBYAR, SEMAR_PAGULINGAN. |
 |Position | Corresponds with a specific part played on an instrument, e.g. PEMADE_SANGSIH, REYONG_1 (leftmost position) |
-| Tone| The name of the note or sound, e.g. DONG, PAK |
+| Tone| The name of the note or sound, e.g. DONG, PAK, GIR |
 | Octave | An octave runs from DING through DANG (or DAING for a seven-note tuning). Octaves are numbered from 0 through 2 and are relative to the instrument's range. The numbering depends on the number of octaves that are (partly) covered by the instrument. <ul><li>one octave: value = 1</li><li>two octaves: the lower octave is numbered 0, the second one 1.</li><li>three octaves: the octaves are numbered 0 through 3. Usually octaves 0 and 2 will contain fewer notes than octave 1.</li><ul/>||
 | Muting | The type of stroke. |
 | Stroke | Currently only used for the reyong, to denote whether the knob or the rim of a chime should be struck. |
