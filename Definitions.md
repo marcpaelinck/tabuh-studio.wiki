@@ -1,3 +1,5 @@
+In the table below, the term `key` is used as a shorthand to refer to the part of the percussion instruments that is struck to play a sound: keys, chimes, cymbals etc.
+
 | **Term**   | **Definition**    |
 |------------|-------------------|
 |Instrument  | An instrument type, such as PEMADE or JEGOGAN |
@@ -5,7 +7,7 @@
 |Position | Corresponds with a specific part played on an instrument, e.g. PEMADE_SANGSIH, REYONG_1 (leftmost position) |
 | Tone| The name of the note or sound, e.g. DONG, PAK, GIR |
 | Octave | An octave runs from DING through DANG (or DAING for a seven-note tuning). Octaves are numbered from 0 through 2 and are relative to the instrument's range. The numbering depends on the number of octaves that are (partly) covered by the instrument. <ul><li>one octave: value = 1</li><li>two octaves: the lower octave is numbered 0, the second one 1.</li><li>three octaves: the octaves are numbered 0 through 3. Usually octaves 0 and 2 will contain fewer notes than octave 1.</li><ul/>||
-| Muting | The type of stroke. |
+| Muting | Determines the muting type when striking a key OPEN: no muting. ABBREVIATED: the key is muted immediately after striking. MUTED: the key is muted while striking. |
 | Stroke | Currently only used for the reyong, to denote whether the knob or the rim of a chime should be struck. |
 | System   | Typically corresponds with a gongan. |
 | Part     | Named part of a composition such as _pepeson_, _pengawak_, _pengecet_, _batel_. This level has two functionalities: <ol><li>Being able to add tags to the progress bar.</li><li>Being able to playback parts in a loop.</li></ol> **Not implemented yet**. |
