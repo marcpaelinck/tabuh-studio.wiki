@@ -21,10 +21,18 @@ A full description of the alphabet can be found [here](https://github.com/marcpa
 <img width="80%" alt="unnamed" src="https://github.com/user-attachments/assets/7229e44b-3f31-4a38-a41a-e024cbc0f2f2" />
 
 ## Gongan metadata
+The syntax of the metadata is:
+
+    {<TYPE> <param1>=<value1> <param2>=<value2> ...}
+
+For the parameters with an asterisk (`*`), the name and equals sign of the first parameter can be omitted. In that case, the parameter value should occur immediately after the parameter type, e.g.:
+
+    {DYNAMICS f positions=[gangsa,ugal] pass=2}
+
 <table>
 <tr><td><b>AUTOKEMPYUNG</b></td><td colspan="5"><b>Suppresses automatic translation to kempyung for sangsih gangsa in case of common notation (e.g. same notation for all gangsa positions).</b></td></tr>
 <tr><td></td><td><b>parameters</b></td><td><b>values</b></td><td><b>example</b></td><td><b>default</b></td><td><b>comment</b></td><tr>
-<tr><td></td><td>status</td><td><b>on</b> or <b>off</b></td><td><b>off</b></td><td></td><td>Should always be <b>off</b>. <b>on</b> will have no effect.</td></tr>
+<tr><td></td><td>status*</td><td><b>on</b> or <b>off</b></td><td><b>off</b></td><td></td><td>Should always be <b>off</b>. <b>on</b> will have no effect.</td></tr>
 <tr><td></td><td>scope</td><td><b>GONGAN</b> or <b>SCORE</b></td><td>GONGAN</td><td>GONGAN</td><td>The scope for which to suppress the validation.</td></tr>
 <tr><td colspan="6"/></tr>
 <tr><td><b>COPY</b></td><td colspan="5"><b>Creates a copy of the given (labeled) gongan</b></td></tr>
@@ -34,62 +42,62 @@ A full description of the alphabet can be found [here](https://github.com/marcpa
 <tr><td colspan="6"/></tr>
 <tr><td><b>DYNAMICS</b></td><td colspan="5"><b>Sets dynamics or a gradual increase/decrease in dynamic.</b></td></tr>
 <tr><td></td><td><b>parameters</b></td><td><b>values</b></td><td><b>example</b></td><td><b>default</b></td><td><b>comment</b></td></tr>
+<tr><td></td><td>value*</td><td>p, mp, mf or f</td><td>mf</td><td></td><td>The value is translated to a MIDI velocity value: p=60, mp=80, mf=100, f=127.</td></tr>
 <tr><td></td><td>positions</td><td>list of position tags</td><td>[gangsa p, gangsa s]</td><td></td><td>The tags should occur in the tag list below</td></tr>
-<tr><td></td><td>value</td><td>p, mp, mf or f</td><td>mf</td><td></td><td>The value is translated to a MIDI velocity value: p=60, mp=80, mf=100, f=127.</td></tr>
 <tr><td></td><td>first_beat</td><td>integer value</td><td>3</td><td>1</td><td>The beat of the gongan where the new dynamics should be applied or where the gradual dynamics change should start</td></tr>
 <tr><td></td><td>beat_count</td><td>integer value</td><td>6</td><td>0</td><td>If 0, the dynamics are effective from the given beat. If greater than 0, the dynamics will gradually increase/decrease over the number of beats, starting with first_beat</td></tr>
 <tr><td></td><td>passes</td><td>list of integer values</td><td>[1]</td><td>all passes</td><td>The passes for which the dynamics change applies.</td></tr>
 <tr><td colspan="6"/></tr>
 <tr><td><b>GONGAN</b></td><td colspan="5"><b>The type of gongan. this affects whether there will be a kempli beat and whether the beat length will be validated.</b></td></tr>
 <tr><td></td><td><b>parameters</b></td><td><b>values</b></td><td><b>example</b></td><td><b>default</b></td><td><b>comment</b></td></tr>
-<tr><td></td><td>type</td><td><b>regular</b>, <b>kebyar</b>, <b>gineman</b></td><td>regular</td><td>regular</td><td>regular adds a kempli beat and activates validation of the beat length. Gineman and kebyar suppress the kempli and disable beat length validation.</td></tr>
+<tr><td></td><td>type*</td><td><b>regular</b>, <b>kebyar</b>, <b>gineman</b></td><td>regular</td><td>regular</td><td>regular adds a kempli beat and activates validation of the beat length. Gineman and kebyar suppress the kempli and disable beat length validation.</td></tr>
 <tr><td colspan="6"/></tr>
 <tr><td><b>GOTO</b></td><td colspan="5"><b>Indicates the next beat in the flow sequence. A GOTO can refer either backward or forward in the notation. The GOTO metadata line can appear at the end of a gongan for more clarity.</b></td></tr>
 <tr><td></td><td><b>parameters</b></td><td><b>values</b></td><td><b>example</b></td><td><b>default</b></td><td><b>comment</b></td></tr>
-<tr><td></td><td>label</td><td>Existing LABEL <b>name</b> parameter.</td><td>PENGECET</td><td></td><td></td></tr>
+<tr><td></td><td>label*</td><td>Existing LABEL <b>name</b> parameter.</td><td>PENGECET</td><td></td><td></td></tr>
 <tr><td></td><td>from_beat</td><td>int</td><td>4</td><td>last</td><td>The beat after which to go to the labelled beat. Beats are numbered from 1. Default is the last beat of the gongan.</td></tr>
 <tr><td></td><td>passes</td><td>list of integer values</td><td>[1,2,3]</td><td>all</td><td>Passes for which the GOTO will be active. If no passes are given, the GOTO will always be active</td></tr>
 <tr><td colspan="6"/></tr>
 <tr><td><b>KEMPLI</b></td><td colspan="5"><b>Suppresses the kempli in a <b>regular</b> gongan.</b></td></tr>
 <tr><td></td><td><b>parameters</b></td><td><b>values</b></td><td><b>example</b></td><td><b>default</b></td><td><b>comment</b></td></tr>
-<tr><td></td><td>status</td><td><b>on</b> or <b>off</b></td><td><b>off</b></td><td></td><td>Usually <b>off</b> will be selected. <b>on</b> would only have effect in a <b>gineman</b> or <b>kebyar</b> gongan.</td></tr>
+<tr><td></td><td>status*</td><td><b>on</b> or <b>off</b></td><td><b>off</b></td><td></td><td>Usually <b>off</b> will be selected. <b>on</b> would only have effect in a <b>gineman</b> or <b>kebyar</b> gongan.</td></tr>
 <tr><td></td><td>beats</td><td>list of integer values</td><td>[5, 6]</td><td>all beats</td><td>The beats for which the kempli should be silenced.</td></tr>
 <tr><td></td><td>scope</td><td><b>GONGAN</b> or <b>SCORE</b></td><td>GONGAN</td><td>GONGAN</td><td>The scope for which to suppress the validation.</td></tr>
 <tr><td colspan="6"/></tr>
 <tr><td><b>LABEL</b></td><td colspan="5"><b>Labels a beat in a gongan. Used in combination with GOTO to change the flow sequence. By default the label refers to the first beat of the gongan.</b></td></tr>
 <tr><td></td><td><b>parameters</b></td><td><b>values</b></td><td><b>example</b></td><td><b>default</b></td><td><b>comment</b></td></tr>
-<tr><td></td><td>name</td><td>character string without spaces</td><td>PENGECET</td><td></td><td>
+<tr><td></td><td>name*</td><td>character string without spaces</td><td>PENGECET</td><td></td><td>
 <tr><td></td><td>beat_nr</td><td>integer</td><td>2</td><td>1</td><td>The beat in the gongan to which the label refers. 1 = first beat.</td></tr>
 <tr><td colspan="6"/></tr>
 <tr><td><b>LOOP</b></td><td colspan="5"><b>Repeats a single gongan.</b></td></tr>
 <tr><td></td><td><b>parameters</b></td><td><b>values</b></td><td><b>example</b></td><td><b>default</b></td><td><b>comment</b></td></tr>
-<tr><td></td><td>count</td><td>integer value</td><td>3</td><td></td><td>Number of times the gongan should be played.</td></tr>
+<tr><td></td><td>count*</td><td>integer value</td><td>3</td><td></td><td>Number of times the gongan should be played.</td></tr>
 <tr><td></td><td>frequency</td><td><b>ONCE</b> or <b>ALWAYS</b></td><td>ONCE</td><td>ALWAYS</td><td>In case the gongan is passed more than once, this parameter indicates whether the gongan should be looped on each pass or only on the first pass.</td></tr>
 <tr><td colspan="6"/></tr>
 <tr><td><b>OCTAVATE</b></td><td colspan="5"><b>Indicates that the notation for an instrument should be transposed by one or more octaves</b></td></tr>
 <tr><td></td><td><b>parameters</b></td><td><b>values</b></td><td><b>example</b></td><td><b>default</b></td><td><b>comment</b></td></tr>
-<tr><td></td><td>instrument</td><td>label of an instrument</td><td>trompong</td><td></td><td>Can be any tag value in the tag list (see below)</td></tr>
+<tr><td></td><td>instrument*</td><td>label of an instrument</td><td>trompong</td><td></td><td>Can be any tag value in the tag list (see below)</td></tr>
 <tr><td></td><td>octaves</td><td>positive or negative int</td><td>-1</td><td></td><td>Be sure that the resulting note values will all remain within the instrument's range</td></tr>
 <tr><td></td><td>scope</td><td><b>GONGAN</b> or <b>SCORE</b></td><td>SCORE</td><td>GONGAN</td><td>The scope for which to octavate: either the current gongan or the entire score.</td></tr>
 <tr><td colspan="6"/></tr>
 <tr><td><b>PART</b></td><td colspan="5"><b>Indicates the start of a new part of the composition. This action will add a tick mark on the progress bar in the MIDI app.</b></td></tr>
 <tr><td></td><td><b>parameters</b></td><td><b>values</b></td><td><b>example</b></td><td><b>default</b></td><td><b>comment</b></td></tr>
-<tr><td></td><td>name</td><td>name (may contain space chars)</td><td>PENGAWAK</td><td></td><td></td></tr>
+<tr><td></td><td>name*</td><td>name (may contain space chars)</td><td>PENGAWAK</td><td></td><td></td></tr>
 <tr><td colspan="6"/></tr>
 <tr><td><b>SEQUENCE</b></td><td colspan="5"><b>Determines the order in which (labeled) gongans should be performed</b></td></tr>
 <tr><td></td><td><b>parameters</b></td><td><b>values</b></td><td><b>example</b></td><td><b>default</b></td><td><b>comment</b></td></tr>
-<tr><td></td><td>value</td><td>list of label names</td><td>[REGULAR, ANGSEL1, REGULAR, ANGSEL2]</td><td></td><td>The list gives the order in which the gongans should be played.</td></tr>
+<tr><td></td><td>value*</td><td>list of label names</td><td>[REGULAR, ANGSEL1, REGULAR, ANGSEL2]</td><td></td><td>The list gives the order in which the gongans should be played.</td></tr>
 <tr><td></td><td>frequency</td><td><b>ONCE</b> or <b>ALWAYS</b></td><td>ONCE</td><td>ALWAYS</td><td>In case the sequence metadata is passed multiple times, this parameter indicates whether the sequence should always be performed or only on the first pass.</td></tr>
 <tr><td colspan="6"/></tr>
 <tr><td><b>SUPPRESS</b></td><td colspan="5"><b>used to suppress specific instruments, e.g. during the first pass of a gongan.</b></td></tr>
 <tr><td></td><td><b>parameters</b></td><td><b>values</b></td><td><b>example</b></td><td><b>default</b></td><td><b>comment</b></td></tr>
-<tr><td></td><td>positions</td><td>list of position tags</td><td>[gangsa p, gangsa s]</td><td></td><td>The tags should occur in the tag list below</td></tr>
+<tr><td></td><td>positions*</td><td>list of position tags</td><td>[gangsa p, gangsa s]</td><td></td><td>The tags should occur in the tag list below</td></tr>
 <tr><td></td><td>passes</td><td>list of integer values</td><td>[1]</td><td>all passes</td><td>The passes for which this meta item should be applied.</td></tr>
 <tr><td></td><td>beats</td><td>list of integer values</td><td>[5, 6]</td><td>all beats</td><td>The beats that should be silenced.</td></tr>
 <tr><td colspan="6"/></tr>
 <tr><td><b>TEMPO</b></td><td colspan="5"><b>used to set a tempo or a gradual increase/decrease in tempo.</b></td></tr>
 <tr><td></td><td><b>parameters</b></td><td><b>values</b></td><td><b>example</b></td><td><b>default</b></td><td><b>comment</b></td></tr>
-<tr><td></td><td>value</td><td>integer value</td><td>120</td><td></td><td>Beats per minute for 4 full-length notes.</td></tr>
+<tr><td></td><td>value*</td><td>integer value</td><td>120</td><td></td><td>Beats per minute for 4 full-length notes.</td></tr>
 <tr><td></td><td>first_beat</td><td>integer value</td><td>3</td><td>1</td><td>The beat of the gongan where the new tempo should be applied or where the gradual tempo change should start</td></tr>
 <tr><td></td><td>beat_count</td><td>integer value</td><td>6</td><td>0</td><td>If 0, the tempo is effective from the given beat. If greater than 0, the tempo will gradually increase/decrease over the number of beats, starting with first_beat</td></tr>
 <tr><td></td><td>passes</td><td>list of integer values</td><td>[1]</td><td>all passes</td><td>The passes for which the tempo change applies.</td></tr>
@@ -102,6 +110,6 @@ A full description of the alphabet can be found [here](https://github.com/marcpa
 <tr><td colspan="6"/></tr>
 <tr><td><b>WAIT</b></td><td colspan="5"><b>Add a period of silence after a gongan. Instruments will not be muted (sound will attenuate).</b></td></tr>
 <tr><td></td><td><b>parameters</b></td><td><b>values</b></td><td><b>example</b></td><td><b>default</b></td><td><b>comment</b></td></tr>
-<tr><td></td><td>seconds</td><td>value with decimals</td><td>2.25</td><td></td><td>Number of seconds. Will be rounded off to the nearest quarter of a second.</td></tr>
+<tr><td></td><td>seconds*</td><td>value with decimals</td><td>2.25</td><td></td><td>Number of seconds. Will be rounded off to the nearest quarter of a second.</td></tr>
 <tr><td></td><td>after</td><td><b>true</b> or <b>false</b></td><td>false</td><td>true</td><td>Indicates whether the silence should be added before or after the gongan (not operational yet).</td></tr>
 <table/>
