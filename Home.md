@@ -6,7 +6,7 @@ Tabuh Studio is a web app that enables gamelan players to practice at home, with
 Tabuh Studio builds upon the experience gained from the development of the current [midi player](https://swarasanti.nl/online-studie/) application. This app is actively being used by players in The Netherlands, Belgium and Spain.
 
 
-Tabuh Studio is currently being developed. A live test version can be found [here](https://swarasanti.nl/tabuh-studio-test/). 
+Tabuh Studio is currently being developed. A working test version can be found [here](https://swarasanti.nl/tabuh-studio-test/). 
 
 
 <img width="80%" height="80%" alt="image" src="https://github.com/user-attachments/assets/2b70bb97-2066-4e48-9a76-82d8439d965c" />
