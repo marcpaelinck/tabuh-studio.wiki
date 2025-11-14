@@ -6,7 +6,7 @@ For an explanation of the symbols used, see <a href="https://swarasanti.nl/music
 
 The notation files are TSV formatted and can best be viewed using an editor that enables the use of fonts. The notation requires the use of the _Bali Music 5_ TrueType font. The repository of the gamelan-notation application contains a language definition for TextPad++.
 
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/11365beb-7d27-45cc-b0e1-345c9c22458e" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/11365beb-7d27-45cc-b0e1-345c9c22458e" />
 
 Each notation file starts with information in the first line including title, instrument types, and the font used. This is followed by multiple _systems_ (called _gongan_ in the Python application) separated by an empty line. </br>
 A gongan contains notation for each instrument on a separate line, and can be preceded and/or followed by metadata. The notation lines are preceded by (an abbreviation of) the name of the instrument position or positions. The metadata contains instructions for the execution (performance) of the notation.
