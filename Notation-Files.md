@@ -3,7 +3,7 @@ The current input for Tabuh Studio consists of a JSON representation of the nota
 ## Notation files
 For an explanation of the symbols used, see <a href="https://swarasanti.nl/music-notation/" target="_blank">this page</a> on the Swara Santi website.  
 
-The notation files are TSV formatted and can best be viewed using an editor that enables the use of fonts. The notation requires the use of the _Bali Music 5_ TrueType font. A language definition for TextPad++ can be found [here](https://github.com/marcpaelinck/gamelan-notation/tree/develop/config/font).
+The notation files are TSV formatted and can best be viewed using an editor that enables the use of fonts. The notation requires the use of the _Bali Music 5_ TrueType font. A language definition for NotePad++ can be found [here](https://github.com/marcpaelinck/gamelan-notation/tree/develop/config/font).
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/11365beb-7d27-45cc-b0e1-345c9c22458e" />
 
