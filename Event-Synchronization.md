@@ -1,4 +1,3 @@
-# Event Synchronization
 The application generates and processes events which trigger actions such as playing a sample or animating the _panggul_ (mallet) of an instrument. These events are created each time a new composition is loaded, and are then scheduled in the Tone.js Transport instance (see the Tone.js [documentation](https://tonejs.github.io/docs)). This is a two-step process:
 1. Create action objects
 2. Schedule the events based on these actions and using the corresponding callback function (`hook`)
@@ -60,4 +59,4 @@ export type CursorAction = {
 }
 ```
 # Event Scheduling
-The events are schedule by the React ScorePlayer element, based on the content of the Timeline object. Here
+The events are scheduled by the React `ScorePlayer` element using the actions stored in the Timeline object. For each action object an event is scheduled in the Tone.js `Transport` instance. A schedule entry consists of a time value and a parametrized value of the corresponding callback function. The parameters are derived from the action's values. The same scheduler is used to fire both the audio and the animation events. This ensures that all events will be performed in sync.
