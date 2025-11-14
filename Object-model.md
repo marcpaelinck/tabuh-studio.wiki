@@ -45,7 +45,7 @@ Note: the current version of the application uses this representation as input. 
 | t | number | attack (start) time of the note or rest. |
 | d | number | duration of the note or rest. |
 
-\* The difference between Note and Symbol is that Symbol elements also contain rests (both note extensions '-' and silences '.'). The duration of a symbol therefore typically equals that of a base note. However there are a few exceptions.
+\* The difference between Note and Symbol is that Symbol elements also contain rests (both note extensions '-' and silences '.'). The duration of a symbol lasts until the start of the next note and is typically equal to the duration of a base note (With a few exceptions rare exceptions).
 
 ## json alternatives
 
