@@ -8,8 +8,8 @@ These are the main libraries used for the development of Tabuh Studio:
 
 # Global structure
 Modules are grouped in folders as follows:
-- components - Definition of React Components.
-- hooks - Definition of functions that have access to React features such as state variables. The callback functions for the sound and animation events can be found here.
-- models - TypeScript type definitions.
-- config - Constants and JSON structures. Should be stored in a database in the future.
+- **components** - Definition of React Components.
+- **hooks** - Definition of functions that have access to React features such as state variables. The callback functions for the sound and animation events can be found here.
+- **models** - TypeScript type definitions.
+- **config** - Constants and JSON structures. Should be stored in a database in the future.
 
