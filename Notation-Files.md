@@ -6,7 +6,7 @@ For an explanation of the symbols used, see <a href="https://swarasanti.nl/music
 
 The notation files are TSV formatted and can best be viewed using an editor that enables the use of fonts. The notation requires the use of the _Bali Music 5_ TrueType font. The repository of the gamelan-notation application contains a language definition for TextPad++.
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/11365beb-7d27-45cc-b0e1-345c9c22458e" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/11365beb-7d27-45cc-b0e1-345c9c22458e" />
 
 Each notation file starts with information in the first line including title, instrument types, and the font used. This is followed by multiple _systems_ (called _gongan_ in the Python application) separated by an empty line. </br>
 A gongan contains notation for each instrument on a separate line, and can be preceded and/or followed by metadata. The notation lines are preceded by (an abbreviation of) the name of the instrument position or positions. The metadata contains instructions for the execution (performance) of the notation.
@@ -18,7 +18,7 @@ The notation uses a font that was created for this purpose. In order to generate
 A full description of the alphabet can be found [here](https://github.com/marcpaelinck/gamelan-notation/blob/develop/config/font/balimusic5font.tsv). The following keyboard definition shows the location of the characters. Combining characters are displayed in blue (superimposed) or red (prefixed superscript).
 
 
-<img width="60%" alt="unnamed" src="https://github.com/user-attachments/assets/7229e44b-3f31-4a38-a41a-e024cbc0f2f2" />
+<img width="80%" alt="unnamed" src="https://github.com/user-attachments/assets/7229e44b-3f31-4a38-a41a-e024cbc0f2f2" />
 
 ## Gongan metadata
 | keyword | parameters | values | example |default |comment |
