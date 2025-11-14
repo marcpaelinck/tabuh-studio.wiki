@@ -1,11 +1,11 @@
 The application generates and processes events which trigger actions such as playing a sample or animating the _panggul_ (mallet) of an instrument. These events are created each time a new composition is loaded, and are then scheduled in the Tone.js Transport instance (see the Tone.js [documentation](https://tonejs.github.io/docs)). This is a two-step process:
-1. Create action objects
-2. Schedule the events based on these actions and using the corresponding callback function (`hook`)
+1. Create action objects.
+2. Schedule the events based on these actions and using the corresponding callback functions (`hook`s).
 
 This two-step approach enables to preprocess the input before the audio components have been initialized. These components are needed to scheduling the events.
 
 ## Action Generation
-Module `score.ts` reads and processes the input file that corresponds with the selected composition. This module creates a Timeline object with lists of actions. Each list contains actions that will later be linked to a specific callback function during the execution step. These callback functions contain the code that takes care of the sound and animation. The Timeline object contains four lists, each containing one type of actions.   
+Module `score.ts` reads and processes the score (JSON input file) of the composition that has been requested by the user. This module creates a Timeline object that contains several actions lists, each one containing a specific type of actions. 
 
 Each action object contains the schedule `time` and the data needed to parametrize the callback function.
 
@@ -59,4 +59,5 @@ export type CursorAction = {
 }
 ```
 # Event Scheduling
-The events are scheduled by the React `ScorePlayer` element using the actions stored in the Timeline object. For each action object an event is scheduled in the Tone.js `Transport` instance. A schedule entry consists of a time value and a parametrized value of the corresponding callback function. The parameters are derived from the action's values. The same scheduler is used to fire both the audio and the animation events. This ensures that all events will be performed in sync.
+A scheduled event consists of a time value and a parametrized instance of the corresponding callback function. The callback functions take care of generating the sound and animation. Each action type corresponds with one callback function. The parameters for the function are taken from the action's values.   
+The events are scheduled by the React `ScorePlayer` element. For each action object an event is scheduled in the Tone.js `Transport` instance. The same scheduler is used to fire both the audio and the animation events. This ensures that all events will be performed in sync.
