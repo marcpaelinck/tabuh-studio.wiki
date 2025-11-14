@@ -2,5 +2,5 @@
 * [[Definitions|Definitions]]
 * [[Notation Files|Notation Files]]
 * [[Object model|Object model]]
-* [[Notation Pre-Processing|Notation-Pre-Processing]]
+* [[Notation Pre-Processing|Notation-Pre‐Processing]]
 * [[Event Synchronization|Event-Synchronization]]
