@@ -1,5 +1,5 @@
 ## Libraries
-These are the main libraries used for the development of Tabuh Studio:
+These are the main libraries[^1] used for the development of Tabuh Studio:
 * [Vite](https://vite.dev/) - Build tool and development server.
 * [React](https://react.dev/) - Library for component-based creation of user interfaces.
 * [TailwindCSS](https://tailwindcss.com/) - CSS framework that enables in-code formatting.
@@ -13,3 +13,4 @@ Modules are grouped in folders as follows:
 - **models** - TypeScript type definitions.
 - **config** - Constants and JSON structures. Should be stored in a database in the future.
 
+[^1]: footnote 1
