@@ -69,7 +69,7 @@ The following `SamplerAction` instance will result in the call `playInstrument(s
 ````js
 sAction = SamplerAction {
   time: {'16n' : 234},
-  position: 'GANGAS_POLOS',
+  position: 'GANGSA_POLOS',
   cleanedSymbol: 'a',
   bpm: 60,
   velocity: 0.75,
