@@ -113,11 +113,12 @@ If a parameter is followed by an asterisk (`*`) in the table below, its name and
 <tr><td></td><td>seconds*</td><td>value with decimals</td><td>2.25</td><td></td><td>Number of seconds. Will be rounded off to the nearest quarter of a second.</td></tr>
 <tr><td></td><td>after</td><td><b>true</b> or <b>false</b></td><td>false</td><td>true</td><td>Indicates whether the silence should be added before or after the gongan (not operational yet).</td></tr>
 <table/>
-<p id="footnote-1">
-[1]: There is an alternative way to denota a gradual change in DYNAMICS or TEMPO using `->`:<br/>
-    {DYNAMICS f->p beat=3 positions=[gangsa]} // decrease dynamics from f to p over the duration of the third beat.<br/>
-    {DYNAMICS ->p beat=3 positions=[gangsa]} // decrease dynamics from the current dynamic value to p over the duration of the third beat.<br/>
-    {DYNAMICS f->p beats=3->5 positions=[gangsa]} // decrease dynamics from f to p over the duration of beats 3 through 5.<br/>
-    {DYNAMICS ->p beats=3->5 positions=[gangsa]} // decrease dynamics from the current dynamic value to p over the duration of beats 3 through 5.
-    {DYNAMICS p beats=3->5 positions=[gangsa]} // same effect as the previous notation.
-</p>
+
+\* There is an alternative way to denote a gradual change in DYNAMICS or TEMPO using `->`:<br/>
+````shell
+{DYNAMICS f->p beat=3 positions=[gangsa]}      decreases dynamics from f to p over the duration of the third beat.   
+{DYNAMICS ->p beat=3 positions=[gangsa]}       decreases dynamics from the current dynamic value to p over the duration of the third beat.  
+{DYNAMICS f->p beats=3->5 positions=[gangsa]}  decreases dynamics from f to p over the duration of beats 3 through 5.  
+{DYNAMICS ->p beats=3->5 positions=[gangsa]}   decreases dynamics from the current dynamic value to p over the duration of beats 3 through 5.  
+{DYNAMICS p beats=3->5 positions=[gangsa]}     same effect as the previous notation.
+````
