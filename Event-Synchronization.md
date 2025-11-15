@@ -59,5 +59,5 @@ export type CursorAction = {
 }
 ```
 # Schedule Events
-A scheduled event consists of a time value and a parametrized instance of the corresponding callback function. The callback functions take care of generating the sound and animation. Each action type corresponds with one callback function. The parameters for the function are taken from the action's values.   
+A scheduled event consists of a time value and a parametrized instance of a callback function that generates a sound or animation effect. Each action type corresponds with one specific callback function. The parameters for the function are taken from the action's values.   
 The events are scheduled by the React `ScorePlayer` element. For each action object an event is scheduled in the Tone.js `Transport` instance. The same scheduler is used for both the audio and the animation events. This ensures that all events will be performed in sync.
