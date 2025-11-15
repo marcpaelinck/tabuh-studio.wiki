@@ -2,7 +2,7 @@ The application generates and processes events which trigger processes such as p
 1. Create action objects.
 2. Schedule the events based on these actions and the corresponding callback functions.
 
-This two-step approach enables to preprocess the input before the audio components have been initialized. These components are needed to scheduling the events.
+This two-step approach enables to preprocess the input before the audio components have been initialized. These components are needed to schedule the events.
 
 ## Create Actions
 Module `score.ts` reads and processes the score (JSON input file) of the composition that has been requested by the user. This module creates a Timeline object that contains several actions lists, each one containing a specific type of actions. 
