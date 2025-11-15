@@ -1,6 +1,6 @@
 The application generates and processes events which trigger actions such as playing a sample or animating the _panggul_ (mallet) of an instrument. These events are created each time a new composition is loaded, and are then scheduled in the Tone.js Transport instance (see the Tone.js [documentation](https://tonejs.github.io/docs)). This is a two-step process:
 1. Create action objects.
-2. Schedule the events based on these actions and using the corresponding callback functions (`hook`s).
+2. Schedule the events based on these actions and using the corresponding callback functions.
 
 This two-step approach enables to preprocess the input before the audio components have been initialized. These components are needed to scheduling the events.
 
