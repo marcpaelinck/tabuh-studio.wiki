@@ -40,7 +40,7 @@ If a parameter is followed by an asterisk (`*`) in the table below, its name and
 <tr><td></td><td>template*</td><td>label name</td><td>PENGECET_REGULAR</td><td></td><td>the gongan that should be copied</td></tr>
 <tr><td></td><td>include</td><td>list of metadata types</td><td>[DYNAMICS, TEMPO]</td><td>[]</td><td>By default the gongan content is copied without metadata.</td></tr>
 <tr><td colspan="6"/></tr>
-<tr><td><b>DYNAMICS<a href="#footnote-1">[1]</a></b></td><td colspan="5"><b>Sets dynamics or a gradual increase/decrease in dynamic.</b></td></tr>
+<tr><td><b>DYNAMICS*</a></b></td><td colspan="5"><b>Sets dynamics or a gradual increase/decrease in dynamic.</b></td></tr>
 <tr><td></td><td><b>parameters</b></td><td><b>values</b></td><td><b>example</b></td><td><b>default</b></td><td><b>comment</b></td></tr>
 <tr><td></td><td>value*</td><td>p, mp, mf or f</td><td>mf</td><td></td><td>The value is translated to a MIDI velocity value: p=60, mp=80, mf=100, f=127.</td></tr>
 <tr><td></td><td>positions</td><td>list of position tags</td><td>[gangsa p, gangsa s]</td><td></td><td>The tags should occur in the tag list below</td></tr>
@@ -95,7 +95,7 @@ If a parameter is followed by an asterisk (`*`) in the table below, its name and
 <tr><td></td><td>passes</td><td>list of integer values</td><td>[1]</td><td>all passes</td><td>The passes for which this meta item should be applied.</td></tr>
 <tr><td></td><td>beats</td><td>list of integer values</td><td>[5, 6]</td><td>all beats</td><td>The beats that should be silenced.</td></tr>
 <tr><td colspan="6"/></tr>
-<tr><td><b>TEMPO<a href="#footnote-1">[1]</a></b></td><td colspan="5"><b>used to set a tempo or a gradual increase/decrease in tempo.</b></td></tr>
+<tr><td><b>TEMPO*</a></b></td><td colspan="5"><b>used to set a tempo or a gradual increase/decrease in tempo.</b></td></tr>
 <tr><td></td><td><b>parameters</b></td><td><b>values</b></td><td><b>example</b></td><td><b>default</b></td><td><b>comment</b></td></tr>
 <tr><td></td><td>value*</td><td>integer value</td><td>120</td><td></td><td>Beats per minute for 4 full-length notes.</td></tr>
 <tr><td></td><td>first_beat</td><td>integer value</td><td>3</td><td>1</td><td>The beat of the gongan where the new tempo should be applied or where the gradual tempo change should start</td></tr>
