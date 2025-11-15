@@ -67,7 +67,7 @@ The events are scheduled by the React `ScorePlayer` component. For each action o
 The following `SamplerAction` instance will result in the call `playInstrument(sAction)` to be scheduled at time `{'16n' : 234`} (time since the start of playback expressed in 1/16th notes). When fired, the callback will play the `gangsa polos DANG octave 0` sample for a duration of 1/16th note with a velocity of 75%. The tempo value of 60 BPM sets the exact duration of the sample playback to 0.25 seconds. Tempo values are relative to 1/4 notes.
 
 ````js
-sAction = SamplerAction {
+const sAction = SamplerAction {
   time: {'16n' : 234},
   position: 'GANGSA_POLOS',
   cleanedSymbol: 'a,',
