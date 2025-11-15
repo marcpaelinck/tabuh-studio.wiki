@@ -4,7 +4,7 @@ The application generates and processes events which trigger actions such as pla
 
 This two-step approach enables to preprocess the input before the audio components have been initialized. These components are needed to scheduling the events.
 
-## Action Generation
+## Create Actions
 Module `score.ts` reads and processes the score (JSON input file) of the composition that has been requested by the user. This module creates a Timeline object that contains several actions lists, each one containing a specific type of actions. 
 
 Each action object contains the schedule `time` and the data needed to parametrize the callback function.
@@ -58,6 +58,6 @@ export type CursorAction = {
   range: number[]
 }
 ```
-# Event Scheduling
+# Schedule Events
 A scheduled event consists of a time value and a parametrized instance of the corresponding callback function. The callback functions take care of generating the sound and animation. Each action type corresponds with one callback function. The parameters for the function are taken from the action's values.   
 The events are scheduled by the React `ScorePlayer` element. For each action object an event is scheduled in the Tone.js `Transport` instance. The same scheduler is used for both the audio and the animation events. This ensures that all events will be performed in sync.
