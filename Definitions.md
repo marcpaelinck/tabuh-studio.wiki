@@ -2,8 +2,6 @@ In the table below, the term `key` is used as a shorthand to refer to the part o
 
 | **Term**   | **Definition**    |
 |------------|-------------------|
-| **Term**   | **Definition**    |
-|------------|-------------------|
 | Beat | group of notes corresponding with one kempli beat. Each beat should be separated by a tab character. The kempli beats will be added by default and do not need to be written in the notation. For technical reasons, the kempli beat is added at the beginning of a beat. As a consequence the GIR should occur at the beginning of the first beat.|
 | Flow | the sequence in which the beats should be played. By default, the flow runs through the gongans in sequence. The flow can be modified with the use of LABEL and GOTO metadata items. These items can be used to repeat parts of the score or to skip to a next part.|
 | Gongan | Part of a score that spans one gong cycle. |
