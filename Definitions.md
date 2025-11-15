@@ -2,7 +2,7 @@ In the table below, the term `key` is used as a shorthand to refer to the part o
 
 | **Term**   | **Definition**    |
 |------------|-------------------|
-| Beat | group of notes corresponding with one kempli beat. Each beat should be separated by a tab character. The kempli beats will be added by default and do not need to be written in the notation. For technical reasons, the kempli beat is added at the beginning of a beat. As a consequence the GIR should occur at the beginning of the first beat.|
+| Beat | group of notes corresponding with one kempli beat. In the notation, each beat is separated by a tab character. |
 | Flow | the sequence in which the beats should be played. By default, the flow runs through the gongans in sequence. The flow can be modified with the use of LABEL and GOTO metadata items. These items can be used to repeat parts of the score or to skip to a next part.|
 | Gongan | Part of a score that spans one gong cycle. |
 | Grace Note | A superscript note preceding another note. A grace note has a short duration and is played right before the note that follows it. Grace notes do not have an octave indicator (dot above or below). Instead, the correct octave is inferred from the octave of the following note. |
