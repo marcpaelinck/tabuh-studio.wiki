@@ -71,8 +71,8 @@ sAction = SamplerAction {
   time: {'16n' : 234},
   position: 'GANGAS_POLOS',
   cleanedSymbol: 'a',
-  bpm: 60
-  velocity: 0.75
+  bpm: 60,
+  velocity: 0.75,
   duration: {'16n': 1}
 }
 ````
