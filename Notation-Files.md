@@ -30,104 +30,104 @@ If a parameter is followed by an asterisk (`*`) in the table below, its name and
     {DYNAMICS f positions=[gangsa,ugal] pass=2}
 
 **AUTOKEMPYUNG  --  Suppresses automatic translation to kempyung for sangsih gangsa in case of common notation (e.g. same notation for all gangsa positions).**
-|**parameters**|**values**|**example**|**default**|**comment**|
+|parameters|values|example|default|comment|
 |-|-|-|-|-|
-||status\**|**on** or **off**|**off**||Should always be **off**. **on** will have no effect.|
+||status\*|**on** or **off**|**off**||Should always be **off**. **on** will have no effect.|
 ||scope|**GONGAN** or **SCORE**|GONGAN|GONGAN|The scope for which to suppress the validation.|
 
 **COPY  --  Creates a copy of the given (labeled) gongan**
-|**parameters**|**values**|**example**|**default**|**comment**|
+|parameters|values|example|default|comment|
 |-|-|-|-|-|
-||template\**|label name|PENGECET_REGULAR||the gongan that should be copied|
+||template\*|label name|PENGECET_REGULAR||the gongan that should be copied|
 ||include|list of metadata types|[DYNAMICS, TEMPO]|[]|By default the gongan content is copied without metadata.|
 
 **DYNAMICS**<sup>1</sup><b>  -- Sets dynamics or a gradual increase/decrease in dynamic.</b>
-|**parameters**|**values**|**example**|**default**|**comment**|
+|parameters|values|example|default|comment|
 |-|-|-|-|-|
-||value\**|p, mp, mf or f|mf||The value is translated to a MIDI velocity value: p=60, mp=80, mf=100, f=127.|
+||value\*|p, mp, mf or f|mf||The value is translated to a MIDI velocity value: p=60, mp=80, mf=100, f=127.|
 ||positions|list of position tags|[gangsa p, gangsa s]||The tags should occur in the tag list below|
 ||first_beat|integer value|3|1|The beat of the gongan where the new dynamics should be applied or where the gradual dynamics change should start|
 ||beat_count|integer value|6|0|If 0, the dynamics are effective from the given beat. If greater than 0, the dynamics will gradually increase/decrease over the number of beats, starting with first_beat|
 ||passes|list of integer values|[1]|all passes|The passes for which the dynamics change applies.|
 
 **GONGAN  --  The type of gongan. this affects whether there will be a kempli beat and whether the beat length will be validated.**
-|**parameters**|**values**|**example**|**default**|**comment**|
+|parameters|values|example|default|comment|
 |-|-|-|-|-|
-||type\**|**regular**, **kebyar**, **gineman**|regular|regular|regular adds a kempli beat and activates validation of the beat length. Gineman and kebyar suppress the kempli and disable beat length validation.|
+||type\*|**regular**, **kebyar**, **gineman**|regular|regular|regular adds a kempli beat and activates validation of the beat length. Gineman and kebyar suppress the kempli and disable beat length validation.|
 
 **GOTO  --  Indicates the next beat in the flow sequence. A GOTO can refer either backward or forward in the notation. The GOTO metadata line can appear at the end of a gongan for more clarity.**
-|**parameters**|**values**|**example**|**default**|**comment**|
+|parameters|values|example|default|comment|
 |-|-|-|-|-|
-||label\**|Existing LABEL **name** parameter.|PENGECET|||
+||label\*|Existing LABEL **name** parameter.|PENGECET|||
 ||from_beat|int|4|last|The beat after which to go to the labelled beat. Beats are numbered from 1. Default is the last beat of the gongan.|
 ||passes|list of integer values|[1,2,3]|all|Passes for which the GOTO will be active. If no passes are given, the GOTO will always be active|
 
 **KEMPLI  --  Suppresses the kempli in a **regular** gongan.**
-|**parameters**|**values**|**example**|**default**|**comment**|
+|parameters|values|example|default|comment|
 |-|-|-|-|-|
-||status\**|**on** or **off**|**off**||Usually **off** will be selected. **on** would only have effect in a **gineman** or **kebyar** gongan.|
+||status\*|**on** or **off**|**off**||Usually **off** will be selected. **on** would only have effect in a **gineman** or **kebyar** gongan.|
 ||beats|list of integer values|[5, 6]|all beats|The beats for which the kempli should be silenced.|
 ||scope|**GONGAN** or **SCORE**|GONGAN|GONGAN|The scope for which to suppress the validation.|
 
 **LABEL  --  Labels a beat in a gongan. Used in combination with GOTO to change the flow sequence. By default the label refers to the first beat of the gongan.**
-|**parameters**|**values**|**example**|**default**|**comment**|
+|parameters|values|example|default|comment|
 |-|-|-|-|-|
-||name\**|character string without spaces|PENGECET||
+||name\*|character string without spaces|PENGECET||
 ||beat_nr|integer|2|1|The beat in the gongan to which the label refers. 1 = first beat.|
 
 **LOOP  --  Repeats a single gongan.**
-|**parameters**|**values**|**example**|**default**|**comment**|
+|parameters|values|example|default|comment|
 |-|-|-|-|-|
-||count\**|integer value|3||Number of times the gongan should be played.|
+||count\*|integer value|3||Number of times the gongan should be played.|
 ||frequency|**ONCE** or **ALWAYS**|ONCE|ALWAYS|In case the gongan is passed more than once, this parameter indicates whether the gongan should be looped on each pass or only on the first pass.|
 
 **OCTAVATE  --  Indicates that the notation for an instrument should be transposed by one or more octaves**
-|**parameters**|**values**|**example**|**default**|**comment**|
+|parameters|values|example|default|comment|
 |-|-|-|-|-|
-||instrument\**|label of an instrument|trompong||Can be any tag value in the tag list (see below)|
+||instrument\*|label of an instrument|trompong||Can be any tag value in the tag list (see below)|
 ||octaves|positive or negative int|-1||Be sure that the resulting note values will all remain within the instrument's range|
 ||scope|**GONGAN** or **SCORE**|SCORE|GONGAN|The scope for which to octavate: either the current gongan or the entire score.|
 
 **PART  --  Indicates the start of a new part of the composition. This action will add a tick mark on the progress bar in the MIDI app.**
-|**parameters**|**values**|**example**|**default**|**comment**|
+|parameters|values|example|default|comment|
 |-|-|-|-|-|
-||name\**|name (may contain space chars)|PENGAWAK|||
+||name\*|name (may contain space chars)|PENGAWAK|||
 
 **SEQUENCE  --  Determines the order in which (labeled) gongans should be performed**
-|**parameters**|**values**|**example**|**default**|**comment**|
+|parameters|values|example|default|comment|
 |-|-|-|-|-|
-||value\**|list of label names|[REGULAR, ANGSEL1, REGULAR, ANGSEL2]||The list gives the order in which the gongans should be played.|
+||value\*|list of label names|[REGULAR, ANGSEL1, REGULAR, ANGSEL2]||The list gives the order in which the gongans should be played.|
 ||frequency|**ONCE** or **ALWAYS**|ONCE|ALWAYS|In case the sequence metadata is passed multiple times, this parameter indicates whether the sequence should always be performed or only on the first pass.|
 
 **SUPPRESS  --  used to suppress specific instruments, e.g. during the first pass of a gongan.**
-|**parameters**|**values**|**example**|**default**|**comment**|
+|parameters|values|example|default|comment|
 |-|-|-|-|-|
-||positions\**|list of position tags|[gangsa p, gangsa s]||The tags should occur in the tag list below|
+||positions\*|list of position tags|[gangsa p, gangsa s]||The tags should occur in the tag list below|
 ||passes|list of integer values|[1]|all passes|The passes for which this meta item should be applied.|
 ||beats|list of integer values|[5, 6]|all beats|The beats that should be silenced.|
 
 **TEMPO**<sup>1</sup><b>  -- used to set a tempo or a gradual increase/decrease in tempo.</b>
-|**parameters**|**values**|**example**|**default**|**comment**|
+|parameters|values|example|default|comment|
 |-|-|-|-|-|
-||value\**|integer value|120||Beats per minute for 4 full-length notes.|
+||value\*|integer value|120||Beats per minute for 4 full-length notes.|
 ||first_beat|integer value|3|1|The beat of the gongan where the new tempo should be applied or where the gradual tempo change should start|
 ||beat_count|integer value|6|0|If 0, the tempo is effective from the given beat. If greater than 0, the tempo will gradually increase/decrease over the number of beats, starting with first_beat|
 ||passes|list of integer values|[1]|all passes|The passes for which the tempo change applies.|
 
 **VALIDATION  --  Suppresses specific aspects of the validation and autocorrection.**
-|**parameters**|**values**|**example**|**default**|**comment**|
+|parameters|values|example|default|comment|
 |-|-|-|-|-|
 ||beats|list of integer values|[5, 6]|all beats|The beats to which the action applies.|
 ||scope|**GONGAN** or **SCORE**|GONGAN|GONGAN|The scope for which to suppress the validation.|
-||ignore|list of items|[kempyung]||List of validations that should be skipped. Possible values: \**beat-duration\**, \**stave-length\**, \**instrument-range\**, **kempyung**|
+||ignore|list of items|[kempyung]||List of validations that should be skipped. Possible values: \*beat-duration\*, \*stave-length\*, \*instrument-range\*, **kempyung**|
 
 **WAIT  --  Add a period of silence after a gongan. Instruments will not be muted (sound will attenuate).**
-|**parameters**|**values**|**example**|**default**|**comment**|
+|parameters|values|example|default|comment|
 |-|-|-|-|-|
-||seconds\**|value with decimals|2.25||Number of seconds. Will be rounded off to the nearest quarter of a second.|
+||seconds\*|value with decimals|2.25||Number of seconds. Will be rounded off to the nearest quarter of a second.|
 ||after|**true** or **false**|false|true|Indicates whether the silence should be added before or after the gongan (not operational yet).|
 
-[1] There is an alternative way to denote a gradual change in DYNAMICS or TEMPO using `->`:<br/>
+<sup>1</sup> There is an alternative way to denote a gradual change in DYNAMICS or TEMPO using `->`:<br/>
 ````shell
 {DYNAMICS f->p beat=3 positions=[gangsa]}      decreases dynamics from f to p over the duration of the third beat.   
 {DYNAMICS ->p beat=3 positions=[gangsa]}       decreases dynamics from the current dynamic value to p over the duration of the third beat.  
