@@ -42,7 +42,7 @@ Creates a copy of the given (labeled) gongan
 |parameters|values|example|default|comment|
 |-|-|-|-|-|
 |template\*|label name|PENGECET_REGULAR||the gongan that should be copied|
-|include|list of metadata types|[DYNAMICS, TEMPO]|[]|By default the gongan content is copied without metadata.|
+|include|(list of) metadata type(s)|[DYNAMICS, TEMPO]|[]|By default the gongan content is copied without metadata.|
 
 #### DYNAMICS (see footnote)
 Sets dynamics or a gradual increase/decrease in dynamic.
@@ -66,7 +66,7 @@ Indicates the next beat in the flow sequence. A GOTO can refer either backward o
 |-|-|-|-|-|
 |label\*|Existing LABEL **name** parameter.|PENGECET|||
 |from_beat|int|4|last|The beat after which to go to the labelled beat. Beats are numbered from 1. Default is the last beat of the gongan.|
-|passes|list of integer values|[1,2,3]|all|Passes for which the GOTO will be active. If no passes are given, the GOTO will always be active|
+|passes|(list of) integer value(s)|[1,2,3]|all|Passes for which the GOTO will be active. If no passes are given, the GOTO will always be active|
 |cycle|number|3|99|Pass after which the pass counter is reset. Setting `passes` and `cycle` to the same value `n` will cause the GOTO action to be activated every `n`th pass.|
 
 #### KEMPLI
@@ -74,7 +74,7 @@ Suppresses the kempli in a **regular** gongan.
 |parameters|values|example|default|comment|
 |-|-|-|-|-|
 |status\*|**on** or **off**|**off**||Usually **off** will be selected. **on** would only have effect in a **gineman** or **kebyar** gongan.|
-|beats|list of integer values|[5, 6]|all beats|The beats for which the kempli should be silenced.|
+|beats|(list of) integer value(s)|[5, 6]|all beats|The beats for which the kempli should be silenced.|
 |scope|**GONGAN** or **SCORE**|GONGAN|GONGAN|The scope for which to suppress the validation.|
 
 #### LABEL
@@ -117,8 +117,8 @@ used to suppress specific instruments, e.g. during the first pass of a gongan.
 |parameters|values|example|default|comment|
 |-|-|-|-|-|
 |positions\*|list of position tags|[gangsa p, gangsa s]||The tags should occur in the tag list below|
-|passes|list of integer values|[1]|all passes|The passes for which this meta item should be applied.|
-|beats|list of integer values|[5, 6]|all beats|The beats that should be silenced.|
+|passes|(list of) integer value(s)|1|all passes|The passes for which this meta item should be applied.|
+|beats|(list of) integer value(s)|[5, 6]|all beats|The beats that should be silenced.|
 
 #### TEMPO (see footnote)
 Set the tempo or a gradual increase/decrease in tempo.
@@ -127,7 +127,7 @@ Set the tempo or a gradual increase/decrease in tempo.
 |value\*|integer value|120||Beats per minute for 4 full-length notes.|
 |first_beat|integer value|3|1|The beat of the gongan where the new tempo should be applied or where the gradual tempo change should start|
 |beat_count|integer value|6|0|If 0, the tempo is effective from the given beat. If greater than 0, the tempo will gradually increase/decrease over the number of beats, starting with first_beat|
-|passes|list of integer values|[1]|all passes|The passes for which the tempo change applies.|
+|passes|(list of) integer value(s)|[1]|all passes|The passes for which the tempo change applies.|
 
 #### VALIDATION
 Suppresses specific aspects of the validation and autocorrection.
@@ -135,7 +135,7 @@ Suppresses specific aspects of the validation and autocorrection.
 |-|-|-|-|-|
 |beats|list of integer values|[5, 6]|all beats|The beats to which the action applies.|
 |scope|**GONGAN** or **SCORE**|GONGAN|GONGAN|The scope for which to suppress the validation.|
-|ignore|list of items|[kempyung]||List of validations that should be skipped. Possible values: \*beat-duration\*, \*stave-length\*, \*instrument-range\*, **kempyung**|
+|ignore|(list of) item(s)|[kempyung]||List of validations that should be skipped. Possible values: \*beat-duration\*, \*stave-length\*, \*instrument-range\*, **kempyung**|
 
 #### WAIT
 Add a period of silence after a gongan. Instruments will not be muted (sound will attenuate).
