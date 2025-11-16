@@ -3,6 +3,7 @@ In the table below, the term `key` is used as a shorthand to refer to the part o
 | **Term**   | **Definition**    |
 |------------|-------------------|
 | Beat | group of notes corresponding with one kempli beat. In the notation, each beat is separated by a tab character. |
+| Chime | Tuned kettle-shaped gongs on the reyong and trompong. The chimes are struck with a wooden sticks wrapped in string (_panggul_). |
 | Flow | the sequence in which the beats should be played. By default, the flow runs through the gongans in sequence. The flow can be modified with the use of LABEL and GOTO metadata items. These items can be used to repeat parts of the score or to skip to a next part.|
 | Gongan | Part of a score that spans one gong cycle. |
 | Grace Note | A superscript note preceding another note. A grace note has a short duration and is played right before the note that follows it. Grace notes do not have an octave indicator (dot above or below). Instead, the correct octave is inferred from the octave of the following note. |
@@ -10,6 +11,7 @@ In the table below, the term `key` is used as a shorthand to refer to the part o
 | Instrument Group | Orchestra type, e.g. GONG_KEBYAR, SEMAR_PAGULINGAN. |
 | Instrument Position | Same as Position. |
 | Kempli Beat | See Beat. A kempli is an instrument that gives the beat in a Balinese gamelan orchestra. |
+| Key | Brass tuned stave mounted above a bamboo resonator. The keys of gangsa-typed instruments are struck with a _panggul_ (mallet, wooden hammer). The term _key_ is sometimes used in this wiki to denote in general the sound-producing elements of any melodic instruments such as the chimes of a reyong. |
 | Measure | Notation of a single instrument within a section. Can contain multiple passes. |
 | Metadata| instructions to the notation parser, such as tempo changes, loops and repeats.|
 | Muting | Determines the muting type when striking a key OPEN: no muting. ABBREVIATED: the key is muted immediately after striking. MUTED: the key is muted while striking. |
