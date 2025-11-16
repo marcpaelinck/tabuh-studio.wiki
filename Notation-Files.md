@@ -67,6 +67,7 @@ Indicates the next beat in the flow sequence. A GOTO can refer either backward o
 |label\*|Existing LABEL **name** parameter.|PENGECET|||
 |from_beat|int|4|last|The beat after which to go to the labelled beat. Beats are numbered from 1. Default is the last beat of the gongan.|
 |passes|list of integer values|[1,2,3]|all|Passes for which the GOTO will be active. If no passes are given, the GOTO will always be active|
+|cycle|number|3|99|Pass after which the pass counter is reset. Setting `passes` and `cycle` to the same value `n` will cause the GOTO action to be activated every `n`th pass.|
 
 #### KEMPLI
 Suppresses the kempli in a **regular** gongan.
