@@ -8,8 +8,8 @@ _Tabuh Studio_ builds upon the experience gained from the development of the cur
 
 _Tabuh Studio_ is currently being developed. A working test version can be found [here](https://swarasanti.nl/tabuh-studio-test/). 
 
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/f93bfa0f-d3b1-4a68-a233-2a3d153ddfa8" />
 
-<img width="80%" height="80%" alt="image" src="https://github.com/user-attachments/assets/2b70bb97-2066-4e48-9a76-82d8439d965c" />
 
 
 
