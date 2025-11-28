@@ -6,3 +6,4 @@
 * [[Notation Pre-Processing|Notation-Pre‐Processing]]
 * [[Event Synchronization|Event-Synchronization]]
 * [[Sundries|Sundries]]
+* [[Meeting Minutes|Meeting-Minutes]]
