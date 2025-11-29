@@ -6,6 +6,7 @@
     - to use the keyboard as much as possible
     - to use instrument aggregation: write a single line of notation for multiple instruments.
 - The user should be able to save gongans as templates which could be reused and modified: e.g. different dynamics or slight modification in the notation such as an angsel.
+- It should be possible to playback a single gongan or measure while editing. This would be a valuable functionality to help find mistakes in the notation.
 
 ### Object Model
 - The object model will consist of two parts:
