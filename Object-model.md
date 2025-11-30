@@ -47,6 +47,36 @@ Note: the current version of the application uses this representation as input. 
 
 \* The difference between Note and Symbol is that Symbol elements also contain rests (both note extensions '-' and silences '.'). The duration of a symbol lasts until the start of the next note and is typically equal to the duration of a base note (With a few exceptions rare exceptions).
 
+## Symbol -> sample mapping
+If the notation refers to a single instrument position, the combination `[symbol, instrument]` should uniquely define a sample.  
+In case of 'shorthand' notation, the combination `[symbol, instrument position]` should uniquely define a sample.  
+Shorthand notation can refer to:  
+  - omitting octavation (underdot or overdot) where this does not cause ambiguity (e.g. notation for an individual reyong position)
+  - writing notation for a group of positions (e.g. `gangsa` which refers to four positions: `pemade polos`, `pemade sangsih`, `kantilan polos` and `kantilan sangsih`.
+In order to eliminate the use of a specific alphabet in the object model, we could use the following formal mapping:
+```
+[symbol, instrument] -> [key, stroke, muting]
+```
+`key` - 'part of the instrument' that is being struck:
+- For gangsa-types: the key (Balinese: _daun_).
+- For reyong, trompong: the chime.
+- For the gong section (considered as a single instrument): the individual instrument (GONG, KEMPUR, KEMONG)
+- For the kendang: the hide (left or right).
+- For ceng-ceng kopyak: the flat side (regular playing style) or the rim (holding one cymbals perpendicular to the other).
+- Some instruments such as kempli, ceng-ceng kecek only have one `key`.  
+
+`stroke` - the way the `key` is struck:
+- reyong, kempli: striking on the knob or on the rim.
+- kendang: the various stroke names kep, pak, de, tut, kung, cung, ...  
+
+`muting`:
+- open: no muting, the instrument is let to attenuate by itself.
+- abbreviated: the key is muted immediately after the stroke (mostly used with gangsa type).
+- muted: the key is muted while it is being struck.
+
+note: the sound of the kendang can be modified by pressing the opposite hide inward. This effect might also be added to the `muting` types. In that case the term `effect` might be more appropriate than `muting`.
+
+
 ## json alternatives
 
 Using one of these alternatives should reduce the loading time and CPU usage.
