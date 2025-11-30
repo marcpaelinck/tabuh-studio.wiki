@@ -55,7 +55,7 @@ Shorthand notation can refer to:
   - omitting octavation (underdot or overdot) where this does not cause ambiguity (e.g. notation for an individual reyong position)
   - writing notation for a group of positions (e.g. `gangsa` which refers to four positions: `pemade polos`, `pemade sangsih`, `kantilan polos` and `kantilan sangsih`.  
 
-### Formal description of a unique 'sound'.
+### Eliminating the use of a notation alphabet in the object model.
 If we want to facilitate the use of multiple notation alphabets, we should consider eliminating the alphabet in the object model. We could use the following formal mapping for this purpose:
 ```
 [symbol, instrument] -> [instrument, key, stroke, muting]
