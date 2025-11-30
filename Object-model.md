@@ -50,7 +50,7 @@ Note: the current version of the application uses this representation as input. 
 ## Symbol -> sample mapping
 ### Unique mapping
 If the notation refers to a single instrument position, the combination `[symbol, instrument]` should uniquely define a sample.  
-In case of 'shorthand' notation, the combination `[symbol, instrument, position]` should uniquely define a sample.  
+In case of 'shorthand' notation, the combination `[symbol, instrument, position]` should uniquely define a (mp3) sample.  
 Shorthand notation can refer to:  
   - omitting octavation (underdot or overdot) where this does not cause ambiguity (e.g. notation for an individual reyong position)
   - writing notation for a group of positions (e.g. `gangsa` which refers to four positions: `pemade polos`, `pemade sangsih`, `kantilan polos` and `kantilan sangsih`.  
