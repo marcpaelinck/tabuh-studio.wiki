@@ -74,7 +74,7 @@ In order to eliminate the use of a specific alphabet in the object model, we cou
 - abbreviated: the key is muted immediately after the stroke (mostly used with gangsa type).
 - muted: the key is muted while it is being struck.
 
-note: the sound of the kendang can be modified by pressing the opposite hide inward. This effect might also be added to the `muting` types. In that case the term `effect` might be more appropriate than `muting`.
+Note: the sound of a kendang stroke can be modified by pressing the opposite hide inward. This effect might also be added to the `muting` types. In that case the term `effect` might be more appropriate than `muting`.
 
 
 ## json alternatives
