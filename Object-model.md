@@ -48,11 +48,14 @@ Note: the current version of the application uses this representation as input. 
 \* The difference between Note and Symbol is that Symbol elements also contain rests (both note extensions '-' and silences '.'). The duration of a symbol lasts until the start of the next note and is typically equal to the duration of a base note (With a few exceptions rare exceptions).
 
 ## Symbol -> sample mapping
+### Unique mapping
 If the notation refers to a single instrument position, the combination `[symbol, instrument]` should uniquely define a sample.  
 In case of 'shorthand' notation, the combination `[symbol, instrument, position]` should uniquely define a sample.  
 Shorthand notation can refer to:  
   - omitting octavation (underdot or overdot) where this does not cause ambiguity (e.g. notation for an individual reyong position)
-  - writing notation for a group of positions (e.g. `gangsa` which refers to four positions: `pemade polos`, `pemade sangsih`, `kantilan polos` and `kantilan sangsih`.
+  - writing notation for a group of positions (e.g. `gangsa` which refers to four positions: `pemade polos`, `pemade sangsih`, `kantilan polos` and `kantilan sangsih`.  
+
+### Formal description of a unique 'sound'.
 In order to eliminate the use of a specific alphabet in the object model, we could use the following formal mapping:
 ```
 [symbol, instrument] -> [instrument, key, stroke, muting]
