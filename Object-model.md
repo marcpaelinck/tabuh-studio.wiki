@@ -70,7 +70,7 @@ In order to eliminate the use of a specific alphabet in the object model, we cou
 
 `stroke` - the way the `key` is struck:
 - reyong, kempli: striking on the knob or on the rim.
-- kendang: the various stroke names kep, pak, de, tut, kung, cung, ...  
+- kendang: the various stroke types kep, pak, de, tut, kung, cung, ...  
 
 `muting`:
 - open: no muting, the instrument is let to attenuate by itself.
