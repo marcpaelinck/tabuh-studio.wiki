@@ -6,3 +6,4 @@ coord = {
         y: event.target.getBoundingClientRect().y
 }
 ```
+
