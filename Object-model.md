@@ -55,7 +55,7 @@ Shorthand notation can refer to:
   - writing notation for a group of positions (e.g. `gangsa` which refers to four positions: `pemade polos`, `pemade sangsih`, `kantilan polos` and `kantilan sangsih`.
 In order to eliminate the use of a specific alphabet in the object model, we could use the following formal mapping:
 ```
-[symbol, instrument] -> [key, stroke, muting]
+[symbol, instrument] -> [instrument, key, stroke, muting]
 ```
 `key` - 'part of the instrument' that is being struck:
 - For gangsa-types: the key (Balinese: _daun_).
