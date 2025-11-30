@@ -56,7 +56,7 @@ Shorthand notation can refer to:
   - writing notation for a group of positions (e.g. `gangsa` which refers to four positions: `pemade polos`, `pemade sangsih`, `kantilan polos` and `kantilan sangsih`.  
 
 ### Formal description of a unique 'sound'.
-In order to eliminate the use of a specific alphabet in the object model, we could use the following formal mapping:
+If we want to facilitate the use of multiple notation alphabets, we should consider eliminating the alphabet in the object model. We could use the following formal mapping for this purpose:
 ```
 [symbol, instrument] -> [instrument, key, stroke, muting]
 ```
