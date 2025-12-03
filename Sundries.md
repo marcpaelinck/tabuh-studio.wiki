@@ -10,12 +10,22 @@ coord = {
 ### Notation
 #### Kendang characters
 ```
-o   tong
-e   teng
-k   kep
-ḱ   kep (emphasis, Laras only)
-p   pak
-ṕ   pak (emphasis, Laras only)
-n   cung
-u   kung
+1 2 NAME
+o o tong
+e e teng
+k k kep
+ḱ   kep (emphasis)
+p p pak
+ṕ   pak (emphasis)
+D D de
+T T tut
+  P plak
+n ᐢ  cung
+u ᐡ kung
+    pung
+  < left ghost note
+  > right ghost note
+
+1: Laras
+2: Tabuh Studio
 ```
