@@ -7,3 +7,15 @@ coord = {
 }
 ```
 
+### Notation
+#### Kendang characters
+```
+o   tong
+e   teng
+k   kep
+ḱ   kep (emphasis, Laras only)
+p   pak
+ṕ   pak (emphasis, Laras only)
+n   cung
+u   kung
+```
