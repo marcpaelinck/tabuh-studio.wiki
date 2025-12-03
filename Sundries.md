@@ -9,23 +9,19 @@ coord = {
 
 ### Notation
 #### Kendang characters
-```
-1 2 NAME
-o o tong
-e e teng
-k k kep
-ḱ   kep (emphasis)
-p p pak
-ṕ   pak (emphasis)
-D D de
-T T tut
-  P plak
-n ᐢ  cung
-u ᐡ kung
-    pung
-  < left ghost note
-  > right ghost note
 
-1: Laras
-2: Tabuh Studio
-```
+|Laras|TS|Stroke|
+|---|---|------|
+| e | e | teng |
+| k | k | kep |
+| ḱ |   | kep (emphasis) |
+| p | p | pak |
+| ṕ |   | pak (emphasis) |
+| D | D | de |
+| T | T | tut |
+|   | P | plak |
+| n | ᐢ |  cung |
+| u | ᐡ | kung |
+|   |   | pung |
+|   | < | left ghost note |
+|   | > | right ghost note |
