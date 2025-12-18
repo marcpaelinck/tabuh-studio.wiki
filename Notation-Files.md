@@ -11,7 +11,7 @@ Each notation file starts with information in the first line including title, in
 
 A **gongan** contains **notation** for each instrument on a separate line, and can be preceded and/or followed by **metadata**. The notation lines start with a **tag**: the (full or abbreviated) name of the instrument position or positions. The metadata contains instructions for the execution (performance) of the notation.
 
-<img width="88%" alt="gongan" src="https://github.com/user-attachments/assets/1790b330-c6be-4990-bae9-30e92572ecbe" />
+<img width="88%" alt="gongan" src="https://github.com/user-attachments/assets/52114c02-17d3-410d-aec4-59db140122c4" />
 
 ## Bali Music 5 font
 The notation uses a font that was created for this purpose. In order to generate the diacritics such as an overdot, underdot and slash (see line 35 in the above image), the font has the ability to superimpose several characters. For instance, an `e` with a slash appended to it (such as at the end of line 35 in the image) is written as `e/`. An `e` with a superimposed slash is written as `e?` (e + shift-slash).  
