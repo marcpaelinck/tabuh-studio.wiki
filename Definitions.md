@@ -5,7 +5,7 @@ In the table below, the term `key` is used as a shorthand to refer to the part o
 | Beat | group of notes corresponding with one kempli beat. In the notation, each beat is separated by a tab character. |
 | Chime | Tuned kettle-shaped gongs on the reyong and trompong. The chimes are struck with a wooden sticks wrapped in string (_panggul_). |
 | Expression  | Term used to denote tempo and dynamics. The combination of notation, expression and flow contains all the necessary information for the Playback Manager to generate the sound and animation for a score. |
-| Flow | the sequence in which the beats should be played. By default, the flow runs through the gongans in sequence. The flow can be modified with the use of LABEL and GOTO metadata items. These items can be used to repeat parts of the score or to skip to a next part.|
+| Flow | the sequence in which the gongans (systems) should be played. By default, the flow runs through the gongans in sequence. The flow can be modified with the use of **goto** and **loop** annotations. These can be used to repeat parts of the score or to skip to a next part.|
 | Gongan | Part of a score that spans one gong cycle. |
 | Grace Note | A superscript note preceding another note. A grace note has a short duration and is played right before the note that follows it. Grace notes do not have an octave indicator (dot above or below). Instead, the correct octave is inferred from the octave of the following note. |
 | Instrument  | An instrument type, such as PEMADE or JEGOGAN |
