@@ -6,7 +6,7 @@ In the table below, the term `key` is used as a shorthand to refer to the part o
 | Chime | Tuned kettle-shaped gongs on the reyong and trompong. The chimes are struck with a wooden sticks wrapped in string (_panggul_). |
 | Expression  | Term used to denote tempo and dynamics. The combination of notation, expression and flow contains all the necessary information for the Playback Manager to generate the sound and animation for a score. |
 | Flow | the sequence in which the gongans (systems) should be played. By default, the flow runs through the gongans in sequence. The flow can be modified with the use of **goto** and **loop** annotations. These can be used to repeat parts of the score or to skip to a next part.|
-| Gongan | Part of a score that spans one gong cycle. |
+| Gongan | Part of a score that spans one gong cycle. See System. |
 | Grace Note | A superscript note preceding another note. A grace note has a short duration and is played right before the note that follows it. Grace notes do not have an octave indicator (dot above or below). Instead, the correct octave is inferred from the octave of the following note. |
 | Instrument  | An instrument type, such as PEMADE or JEGOGAN |
 | Instrument Group | Orchestra type, e.g. GONG_KEBYAR, SEMAR_PAGULINGAN. |
@@ -24,9 +24,9 @@ In the table below, the term `key` is used as a shorthand to refer to the part o
 | Position | Corresponds with a specific part played on an instrument, e.g. PEMADE_SANGSIH, REYONG_1 (leftmost position) |
 | Position | This term is used to discern the different parts that can be played on the same (type of) instrument. Possible positions are _pemade polos_ , _kantilan polos_, _pemade sangsih_, _kantilan sangsih_ and _reyong1_ through _reyong4_. If there is only one position for an instrument type, then the instrument and its position have the same name. E.g. _ugal_, _jegogan_. <br/>A notation can use aggregated positions, e.g. _gangsa polos_ for  _pemade polos_ + _kantilan polos_, _pemade_ for _pemade polos_ + _pemade sangsih_ and gangsa for all pemade and kantilan positions. |
 | Score | The notation for an entire composition. Can also refer to a document containing this notation. | 
-| Section  | Mostly spans one kempli beat |
+| Section  | Mostly spans one _Beat_. If the kempli is selected, a kempli beat will be added automatically at the beginning or end of each section (beginning or end depends on the gongan settings). In case of long _kebyar_ parts, Sections can be used to break up the notation for better readability. |
 | Stave | Alternative term for Measure. |
 | Stroke | Currently only used for the reyong, to denote whether the knob or the rim of a chime should be struck. |
-| System   | Typically corresponds with a gongan. |
+| System   | Typically corresponds with a _Gongan_. However the users are free to organize the notation as they wish.  |
 | Tag | the text at the beginning of a line (*comment*, *metadata* or the name of an instrument or instrument position).|
 | Tone| The name of the note or sound, e.g. DONG, PAK, GIR |
