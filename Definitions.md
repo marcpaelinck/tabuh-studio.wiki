@@ -13,7 +13,7 @@ In the table below, the term `key` is used as a shorthand to refer to the part o
 | Instrument Position | Same as Position. |
 | Kempli Beat | See Beat. A kempli is an instrument that gives the beat in a Balinese gamelan orchestra. |
 | Key | Brass tuned stave mounted above a bamboo resonator. The keys of gangsa-typed instruments are struck with a _panggul_ (mallet, wooden hammer). The term _key_ is sometimes used in this wiki to denote in general the sound-producing elements of any melodic instruments such as the chimes of a reyong. |
-| Loop | Counter that is used during playback to keep track of the number of iterations of a _System_ that contains a **loop** annotation (see _Expression_). The _Loop_ counter is reset after the last loop iteration. This way the loop instruction can be performed again on the next _Pass_. |
+| Loop | Counter that is used during playback to keep track of the number of iterations of a _System_ that contains a **loop** annotation (see _Flow_). The _Loop_ counter is reset after the last loop iteration. This way the loop instruction can be performed again on the next _Pass_. |
 | Measure | Notation of a single instrument within a section. Can contain multiple passes. |
 | Metadata| instructions to the notation parser, such as tempo changes, loops and repeats.|
 | Muting | Determines the muting type when striking a key OPEN: no muting. ABBREVIATED: the key is muted immediately after striking. MUTED: the key is muted while striking. |
