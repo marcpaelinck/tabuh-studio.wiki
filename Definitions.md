@@ -3,7 +3,7 @@ In the table below, the term `key` is used as a shorthand to refer to the part o
 | **Term**   | **Definition**    |
 |------------|-------------------|
 | Annotation | Playback instruction that can be added to a _Section_. There are two types of annotation: _Flow_ and _Expression_. The combination of _Notation_, _Expression_ and _Flow_ contains all the necessary information for the Playback Manager to generate the sound and animation for a score. |
-| Beat | group of notes corresponding with one kempli beat. In the notation, each beat is separated by a tab character. |
+| Beat | group of notes corresponding with one kempli beat. In the notation, each beat is represented in a separate _Section_. |
 | Chime | Tuned kettle-shaped gongs on the reyong and trompong. The chimes are struck with a wooden sticks wrapped in string (_panggul_). |
 | Expression  | Term used to denote **tempo** and **dynamics** which can be specified with _Annotations_.  |
 | Flow | the sequence in which the gongans (systems) should be played. By default, the flow runs through the gongans in sequence. The flow can be modified with the use of **goto** and **loop** _Annotation_. These can be used to repeat parts of the score or to skip to a next part.|
